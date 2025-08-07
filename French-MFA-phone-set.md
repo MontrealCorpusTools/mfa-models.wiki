@@ -1,7 +1,5 @@
-# French MFA phone set
+# Louisiana French
 
-## Louisiana French
+# Parisian French
 
-## Parisian French
-
-## Quebec French
+# Quebec French
