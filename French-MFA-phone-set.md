@@ -109,6 +109,8 @@ w, ɥ, tʃ, dʒ
 
 #### Tones and stress
 
+N/A
+
 ## Phonological Rules
 
 1. Tense vowels /i, y, u/ become lax [ɪ, ʏ, ʊ] in final syllables closed by any consonant other than /v, z, ʒ, ʁ/ or the cluster /vʁ/. In non-final syllables, the alternation between tense and lax variants is more complex, governed by a highly variable harmony system that has prooved elusive to describe.
@@ -121,7 +123,7 @@ w, ɥ, tʃ, dʒ
 
 ## Notes
 
-1. The /a--ɑ/ contrast, which is maintained in Quebec French, is very inconsistently marked in Wiktionary: /ɑ/ is sometimes transcribed with /a/ instead (e.g., *sable* is transcribed as /sabl/ instead of /sɑbl/). The /ɛ--ɜ/ contrast is only very rarely transcribed (/ɜ/ is rendered as /ɛː/ in Wiktionary).
+1. The /a--ɑ/ contrast, which is maintained in Quebec French, is very inconsistently marked in Wiktionary: /ɑ/ is sometimes transcribed with /a/ instead (e.g., *sable* is transcribed as /sabl/ instead of /sɑbl/). The /ɛ--ɜ/ contrast is only very rarely transcribed (and when it is, /ɜ/ is rendered as /ɛː/).
 
 2. If C + /j/ sequences are to be collapsed into a single phone, care should be taken to ensure that /nj/ sequences and /ɲ/ are kept distinct, as they are realized differently according to [Colantoni et al. (2024)](https://www.cambridge.org/core/journals/journal-of-french-language-studies/article/pathways-to-depalatalization-of-the-palatal-nasal-in-quebec-and-hexagonal-french-an-epg-study/FDE674C3B1B998262D95A9A074E2B3E8).
 
