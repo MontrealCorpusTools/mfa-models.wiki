@@ -74,28 +74,45 @@
 
 |                         | Bilabial | Labiodental | Dental | Alveolar | Postalveolar | Retroflex | Palatal | Velar | Uvular | Pharyngeal | Glottal |
 | ----------------------- | :------: | :---------: | :----: | :------: | :----------: | :-------: | :-----: | :---: | :----: | :--------: | :-----: |
-| **Plosive**             |          |             |        |          |              |           |         |       |        |            |         |
-| **Nasal**               |          |             |        |          |              |           |         |       |        |            |         |
+| **Plosive**             | p, b     |             |        | t, d     |              |           |         | k, ɡ  |        |            |         |
+| **Nasal**               | m        |             |        | n        |              |           | ɲ       | ŋ     |        |            |         |
 | **Trill**               |          |             |        |          |              |           |         |       |        |            |         |
 | **Tap or flap**         |          |             |        |          |              |           |         |       |        |            |         |
-| **Fricative**           |          |             |        |          |              |           |         |       |        |            |         |
+| **Fricative**           |          | f, v        |        | s, z     | ʃ, ʒ         |           |         |       | ʁ      |            |         |
 | **Lateral fricative**   |          |             |        |          |              |           |         |       |        |            |         |
-| **Approximate**         |          |             |        |          |              |           |         |       |        |            |         |
-| **Lateral approximate** |          |             |        |          |              |           |         |       |        |            |         |
+| **Approximant**         |          |             |        |          |              |           | j       |       |        |            |         |
+| **Lateral approximant** |          |             |        | l        |              |           |         |       |        |            |         |
 
 #### Other consonants
 
-### Vowels
+w, ɥ, tʃ, dʒ
+
+### Oral vowels
+|                         | Front   |      | Central |      | Back |
+| ----------------------- | :-----: | :--: | :-----: | :--: | :--: |
+| **Close**               | i, y    |      |         |      | u    |
+| **Close-mid**           | e, ø    |      |         |      | o    |
+|                         |         |      | ə       |      |      |
+| **Open-mid**            | ɛ, ɜ, œ |      |         |      | ɔ    |
+| **Open**                | a       |      |         |      | ɑ    |
+
+### Nasal vowels
 |                         | Front |      | Central |      | Back |
 | ----------------------- | :---: | :--: | :-----: | :--: | :--: |
 | **Close**               |       |      |         |      |      |
 | **Close-mid**           |       |      |         |      |      |
 |                         |       |      |         |      |      |
-| **Open-mid**            |       |      |         |      |      |
-| **Open**                |       |      |         |      |      |
+| **Open-mid**            | ɛ̃, œ̃  |      |         |      | ɔ̃    |
+| **Open**                |       |      |         |      | ɑ̃    |
 
 #### Tones and stress
 
 ## Phonological Rules
 
+1. Tense vowels /i, y, u/ become lax [ɪ, ʏ, ʊ] in syllables closed by any consonant other than /v, z, ʒ, ʁ/ or the cluster /vʁ/.
+
 ## Notes
+
+1. The /a--ɑ/ contrast, which is maintained in Quebec French, is very inconsistently marked in Wiktionary: /ɑ/ is sometimes transcribed with /a/ instead (e.g., *sable* is transcribed as /sabl/ instead of /sɑbl/). The /ɛ--ɜ/ contrast is only very rarely transcribed (/ɜ/ is rendered as /ɛː/ in Wiktionary).
+
+2. If C + /j/ sequences are to be collapsed into a single phone, care should be taken to ensure that /nj/ sequences and /ɲ/ are kept distinct, as they are realized differently according to [Colantoni et al. (2024)](https://www.cambridge.org/core/journals/journal-of-french-language-studies/article/pathways-to-depalatalization-of-the-palatal-nasal-in-quebec-and-hexagonal-french-an-epg-study/FDE674C3B1B998262D95A9A074E2B3E8).
