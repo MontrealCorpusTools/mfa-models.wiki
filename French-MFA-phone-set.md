@@ -121,6 +121,10 @@ N/A
 
 4. /ɲ/ backs to [ŋ] in codas.
 
+5. The vowels /e ø o ɜ ɑ ɛ̃ œ̃ ɔ̃ ɑ̃/ are lengthened in all word-final closed syllables. The other vowels are lengthened before /v z ʒ ʁ/ and the cluster /vʁ/ (although vowels before /v z ʒ vʁ/ behave somewhat differently than those before /ʁ/). This level of allophonic detail may not be worth including.
+
+6. High vowels variably devoice or delete in the context of voiceless obstruents.
+
 ## Notes
 
 1. The /a--ɑ/ contrast, which is maintained in Quebec French, is very inconsistently marked in Wiktionary: /ɑ/ is sometimes transcribed with /a/ instead (e.g., *sable* is transcribed as /sabl/ instead of /sɑbl/). The /ɛ--ɜ/ contrast is only very rarely transcribed (and when it is, /ɜ/ is rendered as /ɛː/).
@@ -128,3 +132,5 @@ N/A
 2. If C + /j/ sequences are to be collapsed into a single phone, care should be taken to ensure that /nj/ sequences and /ɲ/ are kept distinct, as they are realized differently according to [Colantoni et al. (2024)](https://www.cambridge.org/core/journals/journal-of-french-language-studies/article/pathways-to-depalatalization-of-the-palatal-nasal-in-quebec-and-hexagonal-french-an-epg-study/FDE674C3B1B998262D95A9A074E2B3E8).
 
 3. The "alveolars" are often described as dental, but there is likely to be inter-speaker variation and not all phonemes necessarily behave identically (cf. [Dart, 1995](https://www.sciencedirect.com/science/article/pii/S0095447097900607) for Metropolitan French).
+
+4. The articulation of the rhotic is highly variable, with taps, trills, fricatives and approximants realizations all possible. Although most speakers use a dorsal articulation, apical rhotics are still seen amongst older speakers in Western Quebec and more generally amongst speakers of Acadian French in the East. Whether apical or dorsal, it is often heavily lenited or deleted in codas, especially word-finally.
