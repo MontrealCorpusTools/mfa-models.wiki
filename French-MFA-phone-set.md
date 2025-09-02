@@ -68,6 +68,8 @@
 
 # Quebec French
 
+Largely based off [Côté (2012)](https://www.degruyterbrill.com/document/doi/10.1075/silv.11.13cot/html).
+
 ## IPA chart
 
 ### Consonants
@@ -109,7 +111,13 @@ w, ɥ, tʃ, dʒ
 
 ## Phonological Rules
 
-1. Tense vowels /i, y, u/ become lax [ɪ, ʏ, ʊ] in syllables closed by any consonant other than /v, z, ʒ, ʁ/ or the cluster /vʁ/.
+1. Tense vowels /i, y, u/ become lax [ɪ, ʏ, ʊ] in final syllables closed by any consonant other than /v, z, ʒ, ʁ/ or the cluster /vʁ/. In non-final syllables, the alternation between tense and lax variants is more complex, governed by a highly variable harmony system that has prooved elusive to describe.
+
+2. /a/ backs to [ɑ] word-finally, except after /w/ and except in certain function words (e.g., la, ma, ta, sa, à).
+
+3. /t, d/ are realized as [ts, dz] before high vowels (obligatorily word-internally, optionally across word boundaries).
+
+4. /ɲ/ backs to [ŋ] in codas.
 
 ## Notes
 
