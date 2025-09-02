@@ -68,7 +68,7 @@
 
 # Quebec French
 
-Largely based off [Côté (2012)](https://www.degruyterbrill.com/document/doi/10.1075/silv.11.13cot/html).
+Largely based on [Côté (2012)](https://www.degruyterbrill.com/document/doi/10.1075/silv.11.13cot/html).
 
 ## IPA chart
 
@@ -117,13 +117,17 @@ N/A
 
 2. /a/ backs to [ɑ] word-finally, except after /w/ and except in certain function words (e.g., la, ma, ta, sa, à).
 
-3. /t, d/ are realized as [ts, dz] before high vowels (obligatorily word-internally, optionally across word boundaries).
+3. The vowels /e ø o ɜ ɑ ɛ̃ œ̃ ɔ̃ ɑ̃/ are lengthened in all word-final closed syllables. The other vowels are lengthened before /v z ʒ ʁ/ and the cluster /vʁ/ (although vowels before /v z ʒ vʁ/ behave somewhat differently than those before /ʁ/). This level of allophonic detail may not be worth including.
 
-4. /ɲ/ backs to [ŋ] in codas.
+4. High vowels variably devoice or delete in the context of voiceless obstruents.
 
-5. The vowels /e ø o ɜ ɑ ɛ̃ œ̃ ɔ̃ ɑ̃/ are lengthened in all word-final closed syllables. The other vowels are lengthened before /v z ʒ ʁ/ and the cluster /vʁ/ (although vowels before /v z ʒ vʁ/ behave somewhat differently than those before /ʁ/). This level of allophonic detail may not be worth including.
+5. /t, d/ are realized as [ts, dz] before high vowels (obligatorily word-internally, optionally across word boundaries).
 
-6. High vowels variably devoice or delete in the context of voiceless obstruents.
+6. /ɲ/ backs to [ŋ] in codas.
+
+7. Word-final consonant clusters with rising or flat sonority are variably reduced. More rarely (especially in formal speaking styles), a following schwa is inserted instead. See [Milne (2014)](https://ruor.uottawa.ca/items/b76e477e-316b-4ee3-b7fd-49463f807248) for more details.
+
+8. Word-medial schwa is often deleted: see [Côté (2012)](https://www.degruyterbrill.com/document/doi/10.1075/silv.11.13cot/html) for details.
 
 ## Notes
 
